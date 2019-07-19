@@ -4,5 +4,4 @@ Lebensdokumente auf http://glossa.uni-graz.at/context:szd vorhanden in dt und en
 
 ## ToDo
 19.7.2019 <br/>
-Änderungen Header für neue Version
 Siehe https://github.com/chpollin/SZD/issues/3
