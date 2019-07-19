@@ -1,6 +1,6 @@
 ## Status
 19.7.2019 <br/> 
-Werkliste auf http://glossa.uni-graz.at/context:szd vorhanden in dt und en; Groß/Kleinschreibung, Beilagen, Auszeichnung _editor_ bereinigt.
+Werkliste auf http://glossa.uni-graz.at/context:szd vorhanden in dt und en; Groß/Kleinschreibung, Beilagen; _editor_ bereinigt und ausgezeichnet in _surname_, _forename_ sowie ergänzt um GND
 <br/><br/>
 
 ## ToDo
