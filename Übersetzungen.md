@@ -2,7 +2,7 @@
 19.7.2019 <br/>
 Übersetzungen auf http://glossa.uni-graz.at/context:szd beinhalten: Menü, statische Beschreibungstexte, Werke, Lebensdokumente, Themenseite Marie Antoinette, Glossar, Biographie, Projektbeschreibung, Suchergebnisseite, Datenkorb, Imprint 
 
-##ToDo
+## ToDo
 19.7.2019 <br/>
 ### Fehlendes:
 Begriffe: fremde Hand, Schenkung Wilhelm Meingast, Schenkung der Erben Stefan Zweigs, Erben von Stefan Zweig, Ankauf, Eine Initiative des Literaturarchivs Salzburg, Provenienzmerkmal in der Bibliothek nach T-PRO
