@@ -3,8 +3,9 @@ Ein SZD Wiki zur Dokumentation
 ## Inhalt
 * [Werke](https://github.com/chpollin/SZD/wiki/Werke)
 * [Lebensdokumente](https://github.com/chpollin/SZD/wiki/Lebensdokumente)
-* [Biographie](https://github.com/chpollin/SZD/wiki/Biographie)
+* [Bibliothek](https://github.com/chpollin/SZD/wiki/Bibliothek)
 * [Autographensammlung](https://github.com/chpollin/SZD/wiki/Autographensammlung)
+* [Biographie](https://github.com/chpollin/SZD/wiki/Biographie)
 * [Personenindex](https://github.com/chpollin/SZD/wiki/Personenindex)
 
 ***
