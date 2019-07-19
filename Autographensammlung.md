@@ -1,3 +1,24 @@
 ## Status
+19.7.2019 <br/><br/>
+Autographenliste auf http://glossa.uni-graz.at/context:szd vorhanden in dt.; Verlinkung im Feld Nachbesitzer bereinigt, Signatur in neuer Zeile (analog zu Bibliothek und Werken)<br/><br/>
+Geklärt im **Skypegespräch vom 17.7.** wurden die Themen:<br/>
+* Feinerschließung der Organisationen - erfolgt später, da es bisher keinen Organisationenindex gibt
+* Anonym verfasste Schriften (Hochzeitsvertrag franz. Könige, Von der Materie...) werden analog zu Bibliothek mit _ohne Verfasser_ angegeben
+* Element `<object>` bezeichnet alles, was kein Text ist (Schreibtisch, Haarlocke etc.) und also keine Sprache hat; so können lang-Tags automatisiert vergeben werden
+* Unter der Kategorie `<object>` gibt es zukünftig Erinnerungsstücke `<object_pers>`, die einer Person betreffen; all diese Objekte werden unter der betroffenen Person `<person_affected>`eingeordnet; die "Autoren" dieser Stücke werden zu "Beteiligten Personen"
+* Bzgl. der Übersetzung sollen zunächst (in SZD V2 Ende September) nur die Feldbezeichnungen übersetzt erscheinen, die Inhalte auf dt.
+* Die Permalinks zu Digitalisaten in der NLI und der British Library werden nach vorläufiger Fertigstellung der Überarbeitung geprüft (Praktikantin klickt durch)
+
 
 ## ToDo
+
+### Zu klären:
+* Worunter werden Goethes Zeichnungen geführt: Autor trifft nicht zu, es bräuchte also z.B. ein Element wie "creator"
+* Wie funktioniert Sortierung, da sie nach SZDAUT-Nummern nicht möglich ist sobald neue Stücke hinzukommen
+* Eventuell Link nach außen auch in zugeklappter Titelzeile gleich anzeigen?
+* Sollen die "Beteiligten Personen" suchbar gemacht werden (wie aktuell der Fall)? Dann müssten sie alle im Personenindex ergänzt werden. Oder bläst das den Index derzeit unnötig auf?
+* "Nachbesitzer" ev. ändern zu "Heutiger Standort" (analog zu Bibliothek, Werke)? Was passiert dann mit Angaben wie "1948 von den Erben..." - weglassen?
+* Die Angabe unter Acquisition "zusammen mit vorhergehender Nummer" ergibt in der Webversion keinen Sinn mehr: Hier müssten entweder die vorherigen Nummern aufgelöst werden, die Information wegfallen oder wir belassen den Text, zeigen ihn aber auf der Website nicht an (können aber somit ggf. später nacharbeiten).
+
+### Neu zu erstellen:
+* Text zu Autographensammlung für Glossar (OM)
