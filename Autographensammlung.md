@@ -19,6 +19,7 @@ Geklärt im **Skypegespräch vom 17.7.** wurden die Themen:<br/>
 * Sollen die "Beteiligten Personen" suchbar gemacht werden (wie aktuell der Fall)? Dann müssten sie alle im Personenindex ergänzt werden. Oder bläst das den Index derzeit unnötig auf?
 * "Nachbesitzer" ev. ändern zu "Heutiger Standort" (analog zu Bibliothek, Werke)? Was passiert dann mit Angaben wie "1948 von den Erben..." - weglassen?
 * Die Angabe unter Acquisition "zusammen mit vorhergehender Nummer" ergibt in der Webversion keinen Sinn mehr: Hier müssten entweder die vorherigen Nummern aufgelöst werden, die Information wegfallen oder wir belassen den Text, zeigen ihn aber auf der Website nicht an (können aber somit ggf. später nacharbeiten).
+* Wording "Autographensammlung" und "Autograph Collection" okay?
 
 ### Neu zu erstellen:
 * Text zu Autographensammlung für Glossar (OM)
