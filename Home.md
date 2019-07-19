@@ -6,4 +6,6 @@ Ein SZD Wiki zur Dokumentation
 * [Biographie](https://github.com/chpollin/SZD/wiki/Biographie)
 * [Autographensammlung](https://github.com/chpollin/SZD/wiki/Autographensammlung)
 * [Personenindex](https://github.com/chpollin/SZD/wiki/Personenindex)
+
+***
 * [Übersetzungen](https://github.com/chpollin/SZD/wiki/Übersetzungen)
