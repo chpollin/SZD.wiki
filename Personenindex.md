@@ -6,7 +6,7 @@ Wenn man Tolstoi (mit i) in unserer Suche eingibt, bekommt man "Das schönste Gr
 
 
 ## ToDo
-Schreibvarianten der Personensuchwort-Personen in den Volltextindex aufnehmen (CP)
+Siehe https://github.com/chpollin/SZD/issues/5
 
 ## Arbeitsschritte
 
