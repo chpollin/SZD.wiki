@@ -13,4 +13,7 @@ Die **Excelversion der Liste wird nach der Übersetzung ad acta gelegt**, es wir
 **Siehe oben**
 * Vor dem endgültigen Umstieg auf das TEI muss die Bibliotheksliste letztmalig mit der Personenabgleichsliste abgeglichen werden, damit die entsprechenden GND-Nummern automatisiert ergänzt werden.
 * ggf. Personensuchworte ergänzen (siehe https://github.com/chpollin/SZD/issues/5)
+
+### Zu klären:
+* ev. Wording ändern zu "Zweigs Bibliothek", v.a. im Englischen
  
