@@ -1,6 +1,7 @@
 ## Status
 19.7.2019 <br/>
-Übersetzungen auf http://glossa.uni-graz.at/context:szd beinhalten: Menü, statische Beschreibungstexte, Werke, Lebensdokumente, Themenseite Marie Antoinette, Glossar, Biographie, Projektbeschreibung, Suchergebnisseite, Datenkorb, Imprint 
+Übersetzungen auf http://glossa.uni-graz.at/context:szd beinhalten: Menü, statische Beschreibungstexte, Werke, Lebensdokumente, Themenseite Marie Antoinette, Glossar, Biographie, Projektbeschreibung, Suchergebnisseite, Datenkorb, Imprint <br/><br/>
+Der aktuelle Werkvertrag mit der Übersetzerin Nina Frey läuft bis 31.10.2019.
 
 ## ToDo
 19.7.2019 <br/>
