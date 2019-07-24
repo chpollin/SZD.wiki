@@ -8,7 +8,10 @@ Werkliste auf http://glossa.uni-graz.at/context:szd vorhanden in dt und en; Gro�
 Siehe https://github.com/chpollin/SZD/issues/2
 <br/><br/>
 
-### Zu prüfende Objekte
+### Zu klären:
+Soll zwischen Paginierung und Foliierung unterschieden werden (vgl. Anfrage Übersetzung)? Wird der Umstand, dass von ZWeig eigentlich foliiert wird, im Glossar ausgewiesen oder sollen die Daten hingehend einer Unterscheidung der Begriffe geändert werden (Werke und Lebensdokumente)?
+
+### Zu prüfende Objekte:
 A great lesson... - "Welt von Gestern"
 Ein Schimmer Licht im Dunkeln - wohin mit übersetztem Autor?
 SZDMSK.19 - Deckblatt, measure type="format"?
