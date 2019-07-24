@@ -12,3 +12,4 @@ Ein SZD Wiki zur Dokumentation
 ***
 * [Übersetzungen](https://github.com/chpollin/SZD/wiki/Übersetzungen)
 * [Aufgaben Praktikantinnen](https://github.com/chpollin/SZD/wiki/Aufgaben-Praktikantinnen)
+* [Mittelfristiges] (https://github.com/chpollin/SZD/wiki/Mittelfristiges)
