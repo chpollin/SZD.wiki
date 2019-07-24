@@ -10,3 +10,4 @@
 <br/><br/>
 * [Übersetzungen](https://github.com/chpollin/SZD/wiki/Übersetzungen)
 * [Aufgaben Praktikantinnen](https://github.com/chpollin/SZD/wiki/Aufgaben-Praktikantinnen)
+* [Mittelfristiges](https://github.com/chpollin/SZD/wiki/Mittelfristiges)
