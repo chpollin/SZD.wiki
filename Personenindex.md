@@ -8,6 +8,10 @@ Wenn man Tolstoi (mit i) in unserer Suche eingibt, bekommt man "Das schönste Gr
 ## ToDo
 Siehe https://github.com/chpollin/SZD/issues/5
 
+### Zu klären:
+* Sollen die "Beteiligten" der Autographenliste in den Personenindex aufgenommen werden?
+
+
 ## Arbeitsschritte
 
 SZDPER.xml kann um weitere Personen erweitert werden. Dazu wird ein neues 
