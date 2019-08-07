@@ -1,4 +1,10 @@
 ## Status
+7.8.2019 <br/><br/>
+**Überlegungen zur Sortierung**<br/>
+Separieren der Objekte in eigene Liste (und Subpage auf Website) oder als eine Kategorie innerhalb der Autographensammlung (ebenso Musik, Literatur)?<br/>
+Sortierung anlegen als mehrstufiges Systems, z.B. Literatur, darin nach Autorinnen, darin nach Objekten.<br/><br/>
+
+
 19.7.2019 <br/><br/>
 Autographenliste auf http://glossa.uni-graz.at/context:szd vorhanden in dt.; Verlinkung im Feld Nachbesitzer bereinigt, Signatur in neuer Zeile (analog zu Bibliothek und Werken)<br/><br/>
 Geklärt im **Skypegespräch vom 17.7.** wurden die Themen:<br/>
