@@ -10,6 +10,7 @@ Siehe https://github.com/chpollin/SZD/issues/5
 
 ### Zu klären:
 * Sollen die "Beteiligten" der Autographenliste in den Personenindex aufgenommen werden?
+* Warum sollen nicht verknüpfte Namen aus der Liste entfernt werden (spätere Nutzung von Namen, die jetzt noch nicht verknüpft sind)?
 
 
 ## Arbeitsschritte
