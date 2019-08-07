@@ -1,8 +1,8 @@
 ## Status
 7.8.2019 <br/><br/>
 **Überlegungen zur Sortierung**<br/>
-Separieren der Objekte in eigene Liste (und Subpage auf Website) oder als eine Kategorie innerhalb der Autographensammlung (ebenso Musik, Literatur)?<br/>
-Sortierung anlegen als mehrstufiges Systems, z.B. Literatur, darin nach Autorinnen, darin nach Objekten.<br/><br/>
+* Separieren der Objekte in eigene Liste (und Subpage auf Website) oder als eine Kategorie innerhalb der Autographensammlung (ebenso Musik, Literatur)?<br/>
+* Sortierung anlegen als mehrstufiges Systems, z.B. Literatur, darin nach Autorinnen, darin nach Objekten.<br/><br/>
 
 
 19.7.2019 <br/><br/>
