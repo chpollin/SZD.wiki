@@ -22,6 +22,7 @@ Geklärt im **Skypegespräch vom 17.7.** wurden die Themen:<br/>
 * Eventuell Link nach außen auch in zugeklappter Titelzeile gleich anzeigen - und mit anderem Symbol (etwa Kamera, siehe Werke)? Begriff "Externe Ressource" ersetzen durch "Digitalisat"?!
 * Sollen die "Beteiligten Personen" suchbar gemacht werden (wie aktuell der Fall)? Dann müssten sie alle im Personenindex ergänzt werden. Oder bläst das den Index derzeit unnötig auf?
 * Wording "Autographensammlung" und "Autograph Collection" okay? Hier sind zukünftig noch neue Kategorien (Bsp. Musik, Literatur, Kunst) zu berücksichtigen und dann kann auch diese Frage final geklärt werden;
+*<name></name> als Auszeichnung für Personen, für die Vor- und Nachname nicht zutrifft (Bsp. <name>Marie Antoinette, Königin von Frankreich</name> oder <name>Michelangelo Buanarotti</name> so zulässig? 
 
 ### Lösungsvorschläge:
 * Worunter werden Goethes Zeichnungen geführt: Autor trifft nicht zu, es bräuchte also z.B. ein Element wie "creator"?    Vorschlag: Neueinführung der Kategorie "Kunst"
