@@ -23,8 +23,8 @@ Geklärt im **Skypegespräch vom 17.7.** wurden die Themen:<br/>
 * Sollen die "Beteiligten Personen" suchbar gemacht werden (wie aktuell der Fall)? Dann müssten sie alle im Personenindex ergänzt werden. Oder bläst das den Index derzeit unnötig auf?
 * Wording "Autographensammlung" und "Autograph Collection" okay? Hier sind zukünftig noch neue Kategorien (Bsp. Musik, Literatur, Kunst) zu berücksichtigen und dann kann auch diese Frage final geklärt werden;
 
-###Lösungsansätze:
-** Worunter werden Goethes Zeichnungen geführt: Autor trifft nicht zu, es bräuchte also z.B. ein Element wie "creator"?    Vorschlag: Neueinführung der Kategorie "Kunst"
+### Lösungsvorschläge:
+* Worunter werden Goethes Zeichnungen geführt: Autor trifft nicht zu, es bräuchte also z.B. ein Element wie "creator"?    Vorschlag: Neueinführung der Kategorie "Kunst"
 * Wie funktioniert Sortierung, da sie nach SZDAUT-Nummern nicht möglich ist sobald neue Stücke hinzukommen
 Vorschlag: wenn technisch nicht anders lösbar - also immer neue Sortierung bei Ergänzung von Stücken notwendig - dann Vergabe neuer Identifikatoren in 5er/10er Schritten (Vergabe neuer Identifikatoren bei Schaffung neuer Kategorien ohnehin notwendig)
 * "Nachbesitzer" ev. ändern zu "Heutiger Standort" (analog zu Bibliothek, Werke) - Angabe schon auf "Heutiger Standort" reduziert! 
