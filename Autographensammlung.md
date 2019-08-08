@@ -16,17 +16,18 @@ Geklärt im **Skypegespräch vom 17.7.** wurden die Themen:<br/>
 * Die Permalinks zu Digitalisaten in der NLI und der British Library werden nach vorläufiger Fertigstellung der Überarbeitung geprüft (Praktikantin klickt durch)
 
 
-## ToDo
+## ToDo/Lösungsvorschläge
 
 ### Zu klären:
-* Worunter werden Goethes Zeichnungen geführt: Autor trifft nicht zu, es bräuchte also z.B. ein Element wie "creator" (Lösung: Neueinführung der Kategorie "Kunst")
-* Wie funktioniert Sortierung, da sie nach SZDAUT-Nummern nicht möglich ist sobald neue Stücke hinzukommen
-(Lösung: wenn technisch nicht anders lösbar - also immer neue Sortierung bei Ergänzung von Stücken notwendig - dann Vergabe neuer Identifikatoren in 5er/10er Schritten)
-* Eventuell Link nach außen auch in zugeklappter Titelzeile gleich anzeigen?
+* Eventuell Link nach außen auch in zugeklappter Titelzeile gleich anzeigen - und mit anderem Symbol (etwa Kamera, siehe Werke)? Begriff "Externe Ressource" ersetzen durch "Digitalisat"?!
 * Sollen die "Beteiligten Personen" suchbar gemacht werden (wie aktuell der Fall)? Dann müssten sie alle im Personenindex ergänzt werden. Oder bläst das den Index derzeit unnötig auf?
-* "Nachbesitzer" ev. ändern zu "Heutiger Standort" (analog zu Bibliothek, Werke)? Was passiert dann mit Angaben wie "1948 von den Erben..." - weglassen?
-* Die Angabe unter Acquisition "zusammen mit vorhergehender Nummer" ergibt in der Webversion keinen Sinn mehr: Hier müssten entweder die vorherigen Nummern aufgelöst werden, die Information wegfallen oder wir belassen den Text, zeigen ihn aber auf der Website nicht an (können aber somit ggf. später nacharbeiten).
-* Wording "Autographensammlung" und "Autograph Collection" okay?
+* Wording "Autographensammlung" und "Autograph Collection" okay? Hier sind zukünftig noch neue Kategorien (Bsp. Musik, Literatur, Kunst) zu berücksichtigen und dann kann auch diese Frage final geklärt werden;
+
+###Lösungsansätze:
+** Worunter werden Goethes Zeichnungen geführt: Autor trifft nicht zu, es bräuchte also z.B. ein Element wie "creator"?    Vorschlag: Neueinführung der Kategorie "Kunst"
+* Wie funktioniert Sortierung, da sie nach SZDAUT-Nummern nicht möglich ist sobald neue Stücke hinzukommen
+Vorschlag: wenn technisch nicht anders lösbar - also immer neue Sortierung bei Ergänzung von Stücken notwendig - dann Vergabe neuer Identifikatoren in 5er/10er Schritten (Vergabe neuer Identifikatoren bei Schaffung neuer Kategorien ohnehin notwendig)
+* "Nachbesitzer" ev. ändern zu "Heutiger Standort" (analog zu Bibliothek, Werke) - Angabe schon auf "Heutiger Standort" reduziert! 
 
 ### Neu zu erstellen:
 * Text zu Autographensammlung für Glossar (OM)
