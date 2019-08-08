@@ -19,8 +19,9 @@ Geklärt im **Skypegespräch vom 17.7.** wurden die Themen:<br/>
 ## ToDo
 
 ### Zu klären:
-* Worunter werden Goethes Zeichnungen geführt: Autor trifft nicht zu, es bräuchte also z.B. ein Element wie "creator"
+* Worunter werden Goethes Zeichnungen geführt: Autor trifft nicht zu, es bräuchte also z.B. ein Element wie "creator" (Lösung: Neueinführung der Kategorie "Kunst")
 * Wie funktioniert Sortierung, da sie nach SZDAUT-Nummern nicht möglich ist sobald neue Stücke hinzukommen
+(Lösung: wenn technisch nicht anders lösbar - also immer neue Sortierung bei Ergänzung von Stücken notwendig - dann Vergabe neuer Identifikatoren in 5er/10er Schritten)
 * Eventuell Link nach außen auch in zugeklappter Titelzeile gleich anzeigen?
 * Sollen die "Beteiligten Personen" suchbar gemacht werden (wie aktuell der Fall)? Dann müssten sie alle im Personenindex ergänzt werden. Oder bläst das den Index derzeit unnötig auf?
 * "Nachbesitzer" ev. ändern zu "Heutiger Standort" (analog zu Bibliothek, Werke)? Was passiert dann mit Angaben wie "1948 von den Erben..." - weglassen?
