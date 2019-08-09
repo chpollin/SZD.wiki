@@ -20,7 +20,8 @@ Geklärt im **Skypegespräch vom 17.7.** wurden die Themen:<br/>
 
 ### Zu klären:
 * Eventuell Link nach außen auch in zugeklappter Titelzeile gleich anzeigen - und mit anderem Symbol (etwa Kamera, siehe Werke)? Begriff "Externe Ressource" ersetzen durch "Digitalisat"?!
-* Sollen die "Beteiligten Personen" suchbar gemacht werden (wie aktuell der Fall)? Dann müssten sie alle im Personenindex ergänzt werden. Oder bläst das den Index derzeit unnötig auf?
+* Sollen die "Beteiligten Personen" suchbar gemacht werden (wie aktuell der Fall)? Dann müssten sie alle im Personenindex ergänzt werden. Oder bläst das den Index derzeit unnötig auf? 
+("Beteiligte Personen" werden von Oliver und Verena noch wesentlich reduziert auf die tatsächlich essentiellen Personen)
 * Wording "Autographensammlung" und "Autograph Collection" okay? Hier sind zukünftig noch neue Kategorien (Bsp. Musik, Literatur, Kunst) zu berücksichtigen und dann kann auch diese Frage final geklärt werden; darin "Verfasser/in" gleich "Künstler/in";
 * Nur `<name>` als Auszeichnung für Personen, für die Vor- und Nachname nicht zutrifft (Bsp. Marie Antoinette, Königin von Frankreich oder Michelangelo Buanarotti) so zulässig?
 * Josef Danhauser "Beethoven auf dem Sterbebett" (SZDAUT.844) & Josef Teltscher "Skizzenbuch..." (SZDAUT.845) - hier neben Kategorie "Autor" (Danhauser/Teltscher) noch Kategorie "Betroffene Person" (Beethoven) ergänzen;
