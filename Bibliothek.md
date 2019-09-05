@@ -3,7 +3,7 @@
 Bibliotheksliste auf http://glossa.uni-graz.at/context:szd auf dt. vorhanden; <br/><br/>
 Im **Skypegespräch vom 15.7.** wurde folgendes Vorgehen vereinbart:
 * Stephan prüft erneut die Liste
-* Nachtrag 17.7.: Verknüpfungen zum Index der Erstausgaben werden noch in Excel ergänzen
+* Nachtrag 17.7.: Verknüpfungen zum Index der Erstausgaben werden noch in Excel ergänzen --> verschoben!
 * Nina bekommt eine Excel-Tabell zur Übersetzung 
 * Analog zu der automatisierten Einspielung der Werke und Lebensdokumente erfolgt dies auch für die Bibliothek durch CP
 
