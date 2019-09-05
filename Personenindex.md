@@ -1,4 +1,7 @@
 ## Status
+5.9.2019<br/><br/>
+Der Personenindex auf Glossa entspricht bzgl. der Anzeigenamen nicht dem Personenabgleichslisten-Excel.
+
 19.7.2019<br/><br/>
 Besprochen wurde folgendes Problem:
 
