@@ -28,7 +28,7 @@ Bach, Carl Philipp Emanuel – ihm zugeordnet auch Johann Sebastian Bach;
 * Titel – momentan noch gesamtes Feld kursiv, aber nur ausgezeichnete Elemente sollen kursiv gesetzt werden;
 * Sprachauszeichnung momentan noch bei Katalog Musik vorhanden!
 * Alphabetische Sortierung angleichen (z.B. Bäuerle SZDAUT.39 am Ende von „B“, ebenso Béranger, Březina etc.)
-* Achtung: bei Einträgen „o.V.“ sind jetzt zwei Beethoven-Sachen (Quittung und Ansuchen) eingeordnet; zusätzlich findet sich hier die Spalte „Veröffentlichung“ – die so gar nicht existiert für die Autographen!
+* Achtung: bei Einträgen „o.V.“ sind jetzt zwei Beethoven-Sachen (Quittung und Ansuchen) eingeordnet - Kategorie "Betroffene Person" einführen; zusätzlich findet sich hier bei allen vier Einträgen die Spalte „Veröffentlichung“ – die so gar nicht existiert für die Autographen - der Rest (etwa Beschreibung) fehlt...
 
 ### Zu klären:
 * Eventuell Link nach außen auch in zugeklappter Titelzeile gleich anzeigen - und mit anderem Symbol (etwa Kamera, siehe Werke)? Begriff "Externe Ressource" ersetzen durch "Digitalisat"?!
