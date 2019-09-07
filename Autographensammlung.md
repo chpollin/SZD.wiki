@@ -1,4 +1,9 @@
 ## Status
+6.9.2019<br/><br/>
+* Autographenliste bis Buchstabe H von VH bearbeitet
+* OM und VH besprechen Einzelfälle per Skype
+* Arbeiten bis Mitte Oktober abgeschlossen <br/><br/>
+
 7.8.2019 <br/><br/>
 **Überlegungen zur Sortierung**<br/>
 * Separieren der Objekte in eigene Liste (und Subpage auf Website) oder als eine Kategorie innerhalb der Autographensammlung (ebenso Musik, Literatur)?<br/>
