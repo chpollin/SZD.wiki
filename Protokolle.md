@@ -1,1 +1,1 @@
-Treffen 5.-6.9., Bremen
+Treffen KW36, Bremen
