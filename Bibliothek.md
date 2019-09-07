@@ -1,4 +1,7 @@
 ## Status
+6.9.2019<br/><br/>
+* Bibliotheksliste (im Excel) wird von Stephan überarbeitet bis Mitte Oktober
+* OM und Stephan prüfen, welche Begriffe schon auf Englisch vorliegen und eventuell einfach ergänzt werden könnten
 19.7.2019<br/><br/>
 Bibliotheksliste auf http://glossa.uni-graz.at/context:szd auf dt. vorhanden; <br/><br/>
 Im **Skypegespräch vom 15.7.** wurde folgendes Vorgehen vereinbart:
