@@ -1,6 +1,6 @@
 ## Status
 6.9.2019<br/><br/>
-Die Veröfffentlichung der Erstausgabenliste wird auf die nächst Projektphase verschoben. 
+Die Veröfffentlichung der Erstausgabenliste wird auf die nächst Projektphase verschoben.<br/><br/>
 19.7.2019<br/><br/>
 Erstausgabenliste auf http://glossa.uni-graz.at/context:szd vorhanden in dt; <br/><br/>
 Besprochen wurde Folgendes:<br/>
