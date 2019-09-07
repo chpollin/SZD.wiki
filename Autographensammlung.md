@@ -24,16 +24,10 @@ Geklärt im **Skypegespräch vom 17.7.** wurden die Themen:<br/>
 ## ToDo/Lösungsvorschläge
 
 ### ToDo:
-* Bei Umfang/Einband – nach „Seiten“ kein Satzzeichen (momentan noch ein Punkt gesetzt)
-* Anzeige Autor*Innennamen: momentan in Spalte VerfasserIn „Vorname Nachname“ –  zur Vereinheitlichung immer gleich: „Nachname Vorname“ (wie bei Werken)
-* Anzeige des Titels in der Listenansicht abgekürzt – nicht innerhalb von Worten kürzen/ganze Worte anzeigen (z.B. SZDAUT.55)
-* Falsche Zuordnungen bei gleich lautenden Nachnamen: 
-Arnim, Bettina: „Petofy dem Sonnengotte“ (SZD-AUT17) – ist in der Listenansicht „Arnim, Achim“ von zugeordnet; oder
-Bach, Carl Philipp Emanuel – ihm zugeordnet auch Johann Sebastian Bach;
-* Titel – momentan noch gesamtes Feld kursiv, aber nur ausgezeichnete Elemente sollen kursiv gesetzt werden;
-* Sprachauszeichnung momentan noch bei Katalog Musik vorhanden!
-* Alphabetische Sortierung angleichen (z.B. Bäuerle SZDAUT.39 am Ende von „B“, ebenso Béranger, Březina etc.)
-* Achtung: bei Einträgen „o.V.“ sind jetzt zwei Beethoven-Sachen (Quittung und Ansuchen) eingeordnet - Kategorie "Betroffene Person" einführen; zusätzlich findet sich hier bei allen vier Einträgen die Spalte „Veröffentlichung“ – die so gar nicht existiert für die Autographen - der Rest (etwa Beschreibung) fehlt...
+
+ToDos' bitte als Issues anlegen: https://github.com/chpollin/SZD/issues/11
+
+
 
 ### Zu klären:
 * Eventuell Link nach außen auch in zugeklappter Titelzeile gleich anzeigen - und mit anderem Symbol (etwa Kamera, siehe Werke)? Begriff "Externe Ressource" ersetzen durch "Digitalisat"?!
