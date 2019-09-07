@@ -8,17 +8,18 @@ Skype mit CP am 6.9. um 14 Uhr; Themen: Aktuelle Projektphase (Version 2 SZD), P
 * Besprechungen zur laufenden Projektphase sowie zum Pflichtenheft des ZIM für 2020/21
 
 ## Protokoll 5.9.
-* Erarbeitung Inhalte für Pflichtenheft des ZIM für 2020/21<br/>
-*** Inhaltliche Priorisierung für laufende Projektphase<br/>**
+* Erarbeitung Inhalte für Pflichtenheft des ZIM für 2020/21<br/><br/>
+* **Inhaltliche Priorisierung für laufende Projektphase**<br/>
 * absolute Priorität hat die englische Übersetzung der Website
 * Werke und Lebensdokumente werden von LZ um noch fehlende Stücke ergänzt für Version 2
 * die Autographenliste wird in V2 veröffentlicht
 * die Themenseite Bibliothek wird in V2 veröffentlicht
 * Erstausgaben werde zurückgestellt und sind nicht Teil der V2
 * weiteres Vorgehen beim Scannen muss mit MM abgesprochen werden; es fehlen Kapazitäten
-* Korrekturphase vor Launch voon V2 notwendig: Übersetzungen müssen überprüft werden, ebenso Graphisches
+* Korrekturphase vor Launch voon V2 notwendig: Übersetzungen müssen überprüft werden, ebenso Graphisches<br/><br/>
 
-* Installation Oxygen 
+* Installation Oxygen
+* Bibliothekskatalog: Änderungen durch Stephan bis in 6 Wochen, dann verarbeitung der Excel-Liste laut Plan, siehe [Bibliothek](https://github.com/chpollin/SZD/wiki/Bibliothek) 
 
 ## Protokoll 6.9.
 ### Skype mit VH: Autographenliste
