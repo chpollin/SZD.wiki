@@ -10,6 +10,10 @@ Ein SZD Wiki zur Dokumentation
 * [Erstausgaben](https://github.com/chpollin/SZD/wiki/Erstausgaben)
 
 ***
+* [Protokolle](https://github.com/chpollin/SZD/wiki/Protokolle)
+
+***
+
 * [Übersetzungen](https://github.com/chpollin/SZD/wiki/Übersetzungen)
 * [Mittelfristiges](https://github.com/chpollin/SZD/wiki/Mittelfristiges)
 * [Kooperationen](https://github.com/chpollin/SZD/wiki/Kooperationen)
