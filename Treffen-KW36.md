@@ -8,7 +8,7 @@ Skype mit CP am 6.9. um 14 Uhr; Themen: Aktuelle Projektphase (Version 2 SZD), P
 * Besprechungen zur laufenden Projektphase sowie zum Pflichtenheft des ZIM für 2020/21
 
 ## Protokoll 5.9.
-* Erarbeitung Inhalte für Pflichtenheft des ZIM für 2020/21
+* Erarbeitung Inhalte für Pflichtenheft des ZIM für 2020/21<br/>
 *** Inhaltliche Priorisierung für laufende Projektphase<br/>**
 * absolute Priorität hat die englische Übersetzung der Website
 * Werke und Lebensdokumente werden von LZ um noch fehlende Stücke ergänzt für Version 2
@@ -45,6 +45,7 @@ Englische Übersetzungen:
 * Korrespondenzen bleiben einstweilen außen vor
 * Scans sollten per IIIF eingebunden werden; falls sich das schwierig gestaltet: einfache Links
 * im Autographenkatalog bleiben vorerst Links, später könnten auch hier Scans direkt per IIIF eingebunden werden
+* Signaturen der Stücke auf Katalogeinträge der NLI verlinken?
 <br/><br/>
 **Pflichtenheft 2020/21**<br/>
 [Link zum Pflichtenheft](https://docs.google.com/document/d/1LSMKrrk8EGxFF17kIKZ05NEcpjHrPIAq_Vpwy-Lp9uo/edit?usp=sharing)
