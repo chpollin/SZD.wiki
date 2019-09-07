@@ -8,15 +8,15 @@ Skype mit CP am 6.9. um 14 Uhr; Themen: Aktuelle Projektphase (Version 2 SZD), P
 * Besprechungen zur laufenden Projektphase sowie zum Pflichtenheft des ZIM für 2020/21
 
 ## Protokoll 5.9.
-* Erarbeitung Inhalte für Pflichtenheft des ZIM für 2020/21<br/><br/>
-* **Inhaltliche Priorisierung für laufende Projektphase**<br/>
-* absolute Priorität hat die englische Übersetzung der Website
-* Werke und Lebensdokumente werden von LZ um noch fehlende Stücke ergänzt für Version 2
-* die Autographenliste wird in V2 veröffentlicht
-* die Themenseite Bibliothek wird in V2 veröffentlicht
-* Erstausgaben werde zurückgestellt und sind nicht Teil der V2
-* weiteres Vorgehen beim Scannen muss mit MM abgesprochen werden; es fehlen Kapazitäten
-* Korrekturphase vor Launch voon V2 notwendig: Übersetzungen müssen überprüft werden, ebenso Graphisches<br/><br/>
+* Erarbeitung Inhalte für Pflichtenheft des ZIM für 2020/21<br/>
+* Inhaltliche Priorisierung für laufende Projektphase:<br/>
+absolute Priorität hat die englische Übersetzung der Website<br/>
+Werke und Lebensdokumente werden von LZ um noch fehlende Stücke ergänzt für Version 2<br/>
+die Autographenliste wird in V2 veröffentlicht<br/>
+die Themenseite Bibliothek wird in V2 veröffentlicht<br/>
+Erstausgaben werde zurückgestellt und sind nicht Teil der V2<br/>
+weiteres Vorgehen beim Scannen muss mit MM abgesprochen werden; es fehlen Kapazitäten<br/>
+Korrekturphase vor Launch voon V2 notwendig: Übersetzungen müssen überprüft werden, ebenso Graphisches<br/>
 
 * Installation Oxygen
 * Bibliothekskatalog: Änderungen durch Stephan bis in 6 Wochen, dann verarbeitung der Excel-Liste laut Plan, siehe [Bibliothek](https://github.com/chpollin/SZD/wiki/Bibliothek) 
@@ -28,7 +28,7 @@ Skype mit CP am 6.9. um 14 Uhr; Themen: Aktuelle Projektphase (Version 2 SZD), P
 * Liste kann bis Mittag Oktober fertig sein
 * es ergeben sich einige Fragen für Christopher, die im Wiki unter ToDos bei [Autographenliste](https://github.com/chpollin/SZD/wiki/Autographensammlung) verzeichnet sind 
 
-### Skype mit CP, Aktuelle Projektphase (Version 2 SZD), Pflichtenheft 2020/21
+### Skype mit CP: Aktuelle Projektphase (Version 2 SZD), Pflichtenheft 2020/21
 **Aktuelle Projeketphase**
 * CP kümmert sich um ToDos der Autographenliste
 * Die Themenseiten zu Bibliothek und Autographen in Form eines Worddokuments mit Links wird von OM an CP geschickt <br/>
@@ -48,6 +48,7 @@ Englische Übersetzungen:
 * im Autographenkatalog bleiben vorerst Links, später könnten auch hier Scans direkt per IIIF eingebunden werden
 * Signaturen der Stücke auf Katalogeinträge der NLI verlinken?
 <br/><br/>
+
 **Pflichtenheft 2020/21**<br/>
 [Link zum Pflichtenheft](https://docs.google.com/document/d/1LSMKrrk8EGxFF17kIKZ05NEcpjHrPIAq_Vpwy-Lp9uo/edit?usp=sharing)
 * Dynamische Anzeige der Suchergebnisse: Suchanzeigen sollten mehr Filterfunktionen bieten und z.B. ausklappbar sein
