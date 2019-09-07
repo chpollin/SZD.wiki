@@ -7,3 +7,4 @@
 * Ausklappbare Suchergebnisse (CP)
 * Möglichkeit ein Buch der Bibliothek / ein Werk des Werkkatalogs unter mehreren Namen / in mehreren Gattungskategorien abzulegen (möglicherweise zu aufwendig in der Wartung der Funktionalität)? 
 * Strukturierung der Scans 
+* Illustrative Elemente in die Seite einbauen
