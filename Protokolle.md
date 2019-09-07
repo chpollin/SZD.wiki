@@ -1,1 +1,1 @@
-Treffen KW36, Bremen
+[Treffen KW36, Bremen](https://github.com/chpollin/SZD/wiki/Treffen-KW36)
