@@ -23,9 +23,7 @@ Geklärt im **Skypegespräch vom 17.7.** wurden die Themen:<br/>
 
 ## ToDo/Lösungsvorschläge
 
-### ToDo:
-
-ToDos' bitte als Issues anlegen: https://github.com/chpollin/SZD/issues/11
+### ToDo: https://github.com/chpollin/SZD/issues/11
 
 
 
