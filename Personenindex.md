@@ -1,6 +1,6 @@
 ## Status
-5.9.2019<br/><br/>
-Der Personenindex auf Glossa entspricht bzgl. der Anzeigenamen nicht dem Personenabgleichslisten-Excel.
+21.11.2019<br/><br/>
+Unter data\Index\Person gibt es jetzt ein File SZDPER_simplList.xml Dieses bildet den aktuellen Personenindex und sollte entsprechend angepasst, verbessert und ergänzt werden. Unabhängig davon können die Namen in den Daten der BIB, AUT, MSK etc. anderes angegeben werden (z.B. andere Schreibung auf Titelblatt), sie sind dann über die GND-Nummer trotzdem verknüpft und werden bei der Suche gefunden.
 
 19.7.2019<br/><br/>
 Besprochen wurde folgendes Problem:
