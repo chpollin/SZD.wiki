@@ -35,10 +35,10 @@ Geklärt im **Skypegespräch vom 17.7.** wurden die Themen:<br/>
 * Achtung: Neuer Eintrag: Titel „Buchbestellung (Fälschung!); Autor: Schiller, Friedrich; jetzt am Ende des Katalogs mit provisorischer Nummerierung „SZDAUT.XXX“ – wie einordnen??
 
 ### Lösungsvorschläge:
-* Worunter werden Goethes Zeichnungen geführt: Autor trifft nicht zu, es bräuchte also z.B. ein Element wie "creator"?    Vorschlag: Neueinführung der Kategorie "Kunst"
+* Element "creator" (Schöpfer) für Zeichnungen (Bsp. Goethe); Vorschlag: Neueinführung der Kategorie "Kunst"
 * Wie funktioniert Sortierung, da sie nach SZDAUT-Nummern nicht möglich ist sobald neue Stücke hinzukommen
 Vorschlag: wenn technisch nicht anders lösbar - also immer neue Sortierung bei Ergänzung von Stücken notwendig - dann Vergabe neuer Identifikatoren in 5er/10er Schritten (Vergabe neuer Identifikatoren bei Schaffung neuer Kategorien ohnehin notwendig)
-* "Nachbesitzer" ev. ändern zu "Heutiger Standort" (analog zu Bibliothek, Werke) - Angabe schon auf "Heutiger Standort" reduziert! 
+
 
 ### Neu zu erstellen:
 * Text zu Autographensammlung für Glossar (OM)
