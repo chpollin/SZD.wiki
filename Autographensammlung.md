@@ -1,8 +1,7 @@
 ## Status
-6.9.2019<br/><br/>
-* Autographenliste bis Buchstabe H von VH bearbeitet
-* OM und VH besprechen Einzelfälle per Skype
-* Arbeiten bis Mitte Oktober abgeschlossen <br/><br/>
+21.11.2019<br/><br/>
+* Autographenliste von OM und VH im zweiten Durchgang der Bearbeitung
+* Arbeiten an der deutschen Version bis 16.12. abgeschlossen<br/><br/>
 
 7.8.2019 <br/><br/>
 **Überlegungen zur Sortierung**<br/>
