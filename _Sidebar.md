@@ -8,8 +8,8 @@
 * [Themenseiten](https://github.com/chpollin/SZD/wiki/Themenseiten)
 * [Personenindex](https://github.com/chpollin/SZD/wiki/Personenindex)
 * [Erstausgaben](https://github.com/chpollin/SZD/wiki/Erstausgaben)
-* [Protokolle](https://github.com/chpollin/SZD/wiki/Protokolle)
 <br/><br/>
+* [Protokolle](https://github.com/chpollin/SZD/wiki/Protokolle)
 * [Übersetzungen](https://github.com/chpollin/SZD/wiki/Übersetzungen)
 * [Mittelfristiges](https://github.com/chpollin/SZD/wiki/Mittelfristiges)
 * [Kooperationen](https://github.com/chpollin/SZD/wiki/Kooperationen)
