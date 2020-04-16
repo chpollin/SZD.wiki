@@ -5,9 +5,9 @@
 * [Bibliothek](https://github.com/chpollin/SZD/wiki/Bibliothek)
 * [Autographensammlung](https://github.com/chpollin/SZD/wiki/Autographensammlung)
 * [Biographie](https://github.com/chpollin/SZD/wiki/Biographie)
+* [Themenseiten](https://github.com/chpollin/SZD/wiki/Themenseiten)
 * [Personenindex](https://github.com/chpollin/SZD/wiki/Personenindex)
 * [Erstausgaben](https://github.com/chpollin/SZD/wiki/Erstausgaben)
-<br/><br/>
 * [Protokolle](https://github.com/chpollin/SZD/wiki/Protokolle)
 <br/><br/>
 * [Übersetzungen](https://github.com/chpollin/SZD/wiki/Übersetzungen)
