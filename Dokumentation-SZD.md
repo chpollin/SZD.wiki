@@ -1,5 +1,3 @@
-Dokumentation
-
 ## Inhalt
 * [Werke](https://github.com/chpollin/SZD/wiki/Werke)
 * [Lebensdokumente](https://github.com/chpollin/SZD/wiki/Lebensdokumente)
