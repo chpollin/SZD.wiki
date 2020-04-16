@@ -1,4 +1,4 @@
-Ein SZD Wiki zur Dokumentation
+Dokumentation
 
 ## Inhalt
 * [Werke](https://github.com/chpollin/SZD/wiki/Werke)
