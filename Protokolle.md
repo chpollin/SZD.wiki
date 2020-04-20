@@ -7,3 +7,5 @@
 ## 2020
 
 [Treffen KW11, Salzburg](https://docs.google.com/document/d/1grX-Fy7GCl6b0GNS0GPRBVtfJsePc4ycdE2D-8Gqzr0/edit?usp=sharing)
+
+[Skype-Konferenz, 1604.2020](https://docs.google.com/document/d/1l-PPc-M5iXxeqexCEZkZ4p2ox96l5PQ19DnNEtpUwKk/edit?usp=sharing)
