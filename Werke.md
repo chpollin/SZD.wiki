@@ -4,7 +4,7 @@
 
 `<biblFull ana="02_Die" xml:id="SZDMSK.166">`
 
-@ana dient als Hilfskonstruktion, damit die Sortierung gesteuert werden kann. Manche Objekte sind "wichtiger" als andere bzw. beginnen gleich (Werknotizen 1, Werknotizen 2: ...). Damit dann Objekte die "Zusammengehören" auch an die gleiche Stelle sortiert werden, auch wenn es nicht der alphabetischen Sortierung entspricht.
+@ana dient als Hilfskonstruktion, damit die Sortierung gesteuert werden kann. Manche Objekte sind "wichtiger" als andere bzw. beginnen gleich (Werknotizen 1, Werknotizen 2: ...). Damit dann Objekte die "uusammengehören" auch an die gleiche Stelle sortiert werden, auch wenn es nicht der alphabetischen Sortierung entspricht.
 
 ## Beilagen 
 
