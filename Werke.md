@@ -1,3 +1,11 @@
+# TEI Annotation
+
+## @ana in <biblFull> [tag abuse, fix needed]
+
+`<biblFull ana="02_Die" xml:id="SZDMSK.166">`
+
+@ana dient als Hilfskonstruktion, damit die Sortierung gesteuert werden kann. Manche Objekte sind "wichtiger" als andere bzw. beginnen gleich (Werknotizen 1, Werknotizen 2: ...). Damit dann Objekte die "Zusammengehören" auch an die gleiche Stelle sortiert werden, auch wenn es nicht der alphabetischen Sortierung entspricht.
+
 ## Beilagen 
 
 Damit man Beilagen und Objekte miteinander verknüpfen kann
@@ -8,16 +16,6 @@ Beispiel: "Werknotizen 7"; Referenz zum neuen "Beilagen-Objekt".
 _Das erste Wort über den Ozean | Manuskript | SZ-AAP/W45.1 [Beilage]_
 
 ### TEI
-
-#### @ana in <biblFull> [tag abuse, fix needed]
-
-`<biblFull ana="02_Die" xml:id="SZDMSK.166">`
-
-@ana dient als Hilfskonstruktion, damit die Sortierung gesteuert werden kann. Manche Objekte sind "wichtiger" als andere bzw. beginnen gleich (Werknotizen 1, Werknotizen 2: ...). Damit dann Objekte die "Zusammengehören" auch an die gleiche Stelle sortiert werden, auch wenn es nicht der alphabetischen Sortierung entspricht.
-
-
-#### Beilagen
-
 Für jede Beilage muss ein neues SZDMSK angelegt werden und eben mit den vorhanden Elementen befüllt werden. Beim alten Eintrag muss der Text zur Beilage entfernt werden. An diese Stelle kommt ein
 
 `<item ana="szdg:Enclosures">`
