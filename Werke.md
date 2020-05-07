@@ -1,6 +1,6 @@
 # TEI Annotation
 
-## @ana in <biblFull> [tag abuse, fix needed]
+## @ana in `<biblFull>` [tag abuse, fix needed]
 
 `<biblFull ana="02_Die" xml:id="SZDMSK.166">`
 
