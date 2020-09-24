@@ -1,4 +1,4 @@
-* [HOME](https://github.com/chpollin/SZD/wiki)
+* [SZD Wiki-HOME](https://github.com/chpollin/SZD/wiki)
 <br/><br/>
 * [Werke](https://github.com/chpollin/SZD/wiki/Werke)
 * [Lebensdokumente](https://github.com/chpollin/SZD/wiki/Lebensdokumente)
