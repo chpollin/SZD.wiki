@@ -17,11 +17,16 @@ In [STARTSEITE.xml](https://github.com/chpollin/SZD/blob/master/webpage/STARTSEI
 
 `t:ref/@target` den Hyperlink und innerhalb des `t:ref` den Tooltip.
 
-### EN|DE
-
-Wird über ein `<div xml:lang="de">` und ein `<div xml:lang="en">` gesteuert. 
-
 
 # About
 
 Der Text unter [Projekt](http://glossa.uni-graz.at/archive/objects/context:szd/methods/sdef:Context/get?mode=about&locale=de) kann im Datenstrom _ABOUT_ in [https://gams.uni.graz.at/context:szd](https://gams.uni-graz.at/archive/objects/context:szd) angepasst werden und entspricht [ABOUT.xml](https://github.com/chpollin/SZD/blob/master/webpage/ABOUT.xml)
+
+# Impressum
+
+Der Text unter [Impressum](http://stefanzweig.digital/archive/objects/context:szd/methods/sdef:Context/get?mode=imprint&locale=de) (im Footer der Seite) kann im Datenstrom _IMPRINT_ in [https://gams.uni.graz.at/context:szd](https://gams.uni-graz.at/archive/objects/context:szd) angepasst werden und entspricht [IMPRINT.xml](https://github.com/chpollin/SZD/blob/master/webpage/IMPRINT.xml)
+
+# EN|DE
+
+Wird in allen XML/TEI über ein `<div xml:lang="de">` und ein `<div xml:lang="en">` gesteuert. 
+
