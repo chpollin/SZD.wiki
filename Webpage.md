@@ -22,7 +22,7 @@ In [STARTSEITE.xml](https://github.com/chpollin/SZD/blob/master/webpage/STARTSEI
 
 Der Text unter [Projekt](http://glossa.uni-graz.at/archive/objects/context:szd/methods/sdef:Context/get?mode=about&locale=de) kann im Datenstrom _ABOUT_ in [https://gams.uni.graz.at/context:szd](https://gams.uni-graz.at/archive/objects/context:szd) angepasst werden und entspricht [ABOUT.xml](https://github.com/chpollin/SZD/blob/master/webpage/ABOUT.xml)
 
-# Impressum
+# Impressum ($mode = 'imprint'
 
 Der Text unter [Impressum](http://stefanzweig.digital/archive/objects/context:szd/methods/sdef:Context/get?mode=imprint&locale=de) (im Footer der Seite) kann im Datenstrom _IMPRINT_ in [https://gams.uni.graz.at/context:szd](https://gams.uni-graz.at/archive/objects/context:szd) angepasst werden und entspricht [IMPRINT.xml](https://github.com/chpollin/SZD/blob/master/webpage/IMPRINT.xml)
 
@@ -30,3 +30,9 @@ Der Text unter [Impressum](http://stefanzweig.digital/archive/objects/context:sz
 
 Wird in allen XML/TEI über ein `<div xml:lang="de">` und ein `<div xml:lang="en">` gesteuert. 
 
+# XSLT
+
+szd-context.xsl mit
+* `$mode = 'about'`
+* `$mode = 'imprint'`
+* `$mode = ''` bzw. `<otherwise>` für Home
