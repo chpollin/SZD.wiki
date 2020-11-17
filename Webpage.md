@@ -32,7 +32,7 @@ Wird in allen XML/TEI über ein `<div xml:lang="de">` und ein `<div xml:lang="en
 
 # XSLT
 
-szd-context.xsl mit
+szd-context.xsl
 * `$mode = 'about'`
 * `$mode = 'imprint'`
 * `$mode = ''` bzw. `<otherwise>` für Home
