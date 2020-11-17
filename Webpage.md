@@ -15,6 +15,7 @@ In [STARTSEITE.xml](https://github.com/chpollin/SZD/blob/master/webpage/STARTSEI
 
 `t:ref/@target` den Hyperlink und innerhalb des `t:ref` den Tooltip.
 
-## EN|DE
+### EN|DE
 
 Wird über ein `<div xml:lang="de">` und ein `<div xml:lang="en">` gesteuert. 
+
