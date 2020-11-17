@@ -1,0 +1,14 @@
+# Startseite
+
+In [STARTSEITE.xml](https://github.com/chpollin/SZD/blob/master/webpage/STARTSEITE.xml) wird der Text für die Startseite in XML/TEI angegeben.
+
+Über Cirilo kann das angezeigte Bild geändert werden. Dazu muss man den Datenstrom [STARTBILD](http://glossa.uni-graz.at/archive/objects/context:szd/datastreams/STARTBILD/content) anpassen. Weiters kann man im XML/TEI in folgender Struktur den Hyperlink und den Tooltip anpassen:
+
+```
+<figure type="home">
+  <graphic url="/archive/objects/context:szd/datastreams/STARTBILD/content"/>
+  <caption><ref target="https://stefanzweig.digital">Stefan Zweig digital</ref></caption>
+</figure>
+```
+
+`t:ref/@target` den Hyperlink und innerhalb des `t:ref` den Tooltip.
