@@ -2,6 +2,8 @@
 
 ## Startbild + Tooltip anpassen
 
+STARTSEITE.xml entspricht dem Datenstrom `STARSEITE` in [https://gams.uni.graz.at/context:szd](https://gams.uni-graz.at/archive/objects/context:szd).  
+
 In [STARTSEITE.xml](https://github.com/chpollin/SZD/blob/master/webpage/STARTSEITE.xml) wird der Text für die Startseite in XML/TEI angegeben.
 
 Über Cirilo kann das angezeigte Bild geändert werden. Dazu muss man den Datenstrom [STARTBILD](http://glossa.uni-graz.at/archive/objects/context:szd/datastreams/STARTBILD/content) anpassen. Weiters kann man im [STARTSEITE.xml](https://github.com/chpollin/SZD/blob/master/webpage/STARTSEITE.xml) in folgender Struktur den Hyperlink und den Tooltip anpassen:
