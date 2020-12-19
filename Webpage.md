@@ -26,6 +26,25 @@ Der Text unter [Projekt](http://glossa.uni-graz.at/archive/objects/context:szd/m
 
 Der Text unter [Impressum](http://stefanzweig.digital/archive/objects/context:szd/methods/sdef:Context/get?mode=imprint&locale=de) (im Footer der Seite) kann im Datenstrom _IMPRINT_ in [https://gams.uni.graz.at/context:szd](https://gams.uni-graz.at/archive/objects/context:szd) angepasst werden und entspricht [IMPRINT.xml](https://github.com/chpollin/SZD/blob/master/webpage/IMPRINT.xml)
 
+# Neues
+
+Der Text unter [Neues](http://glossa.uni-graz.at/archive/objects/context:szd/methods/sdef:Context/get?locale=de&mode=news) kann im Datenstrom _NEWS_ in [https://gams.uni.graz.at/context:szd](https://gams.uni-graz.at/archive/objects/context:szd) angepasst werden und entspricht [NEWS.xml](https://github.com/chpollin/SZD/blob/master/webpage/NEWS.xml)
+
+`<div xml:lang="de">` und `<div xml:lang="en">` definieren die Einträge in den zwei Sprachen und mit `<div type="news" n="2">` werden die News-Einträge klassifiziert. Das @n definiert die Reihenfolge der Einträge, wobei höhere @n weiter oben sind bzw. die Sequenz im XML einhalten. (neue Einträge stehen weiter oben). 
+
+## Hyperlinks mit neuem Tab
+
+Können mit <ref target="https://www.google.com/" type="href">Ein Link</span> hinzugefügt werden.
+
+## Bilder
+
+```
+<figure>
+  <graphic url="https://www.filmtourismus.de/wp-content/uploads/2016/06/vor-der-morgenroete-drehorte.jpg"/>
+  <caption><ref target="https://stefanzweig.digital">Text zum Bild</ref></caption>
+</figure>
+```
+
 # EN|DE
 
 Wird in allen XML/TEI über ein `<div xml:lang="de">` und ein `<div xml:lang="en">` gesteuert. 
@@ -34,5 +53,6 @@ Wird in allen XML/TEI über ein `<div xml:lang="de">` und ein `<div xml:lang="en
 
 szd-context.xsl
 * `$mode = 'about'`
+* `$mode = 'news'`
 * `$mode = 'imprint'`
 * `$mode = ''` bzw. `<otherwise>` für Home
