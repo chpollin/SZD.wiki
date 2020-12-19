@@ -40,7 +40,7 @@ Der Text unter [Neues](http://glossa.uni-graz.at/archive/objects/context:szd/met
 
 ## Hyperlinks mit neuem Tab
 
-Können mit <ref target="https://www.google.com/" type="href">Ein Link</span> hinzugefügt werden.
+Können mit `<ref target="https://www.google.com/" type="href">Ein Link</ref>` hinzugefügt werden.
 
 ## Bilder
 
