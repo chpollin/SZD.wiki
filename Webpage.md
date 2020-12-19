@@ -20,13 +20,19 @@ In [STARTSEITE.xml](https://github.com/chpollin/SZD/blob/master/webpage/STARTSEI
 
 # About
 
+$mode = 'about'
+
 Der Text unter [Projekt](http://glossa.uni-graz.at/archive/objects/context:szd/methods/sdef:Context/get?mode=about&locale=de) kann im Datenstrom _ABOUT_ in [https://gams.uni.graz.at/context:szd](https://gams.uni-graz.at/archive/objects/context:szd) angepasst werden und entspricht [ABOUT.xml](https://github.com/chpollin/SZD/blob/master/webpage/ABOUT.xml)
 
-# Impressum ($mode = 'imprint'
+# Impressum 
+
+$mode = 'imprint'
 
 Der Text unter [Impressum](http://stefanzweig.digital/archive/objects/context:szd/methods/sdef:Context/get?mode=imprint&locale=de) (im Footer der Seite) kann im Datenstrom _IMPRINT_ in [https://gams.uni.graz.at/context:szd](https://gams.uni-graz.at/archive/objects/context:szd) angepasst werden und entspricht [IMPRINT.xml](https://github.com/chpollin/SZD/blob/master/webpage/IMPRINT.xml)
 
-# Neues
+# Neues 
+
+$mode = 'news'`
 
 Der Text unter [Neues](http://glossa.uni-graz.at/archive/objects/context:szd/methods/sdef:Context/get?locale=de&mode=news) kann im Datenstrom _NEWS_ in [https://gams.uni.graz.at/context:szd](https://gams.uni-graz.at/archive/objects/context:szd) angepasst werden und entspricht [NEWS.xml](https://github.com/chpollin/SZD/blob/master/webpage/NEWS.xml)
 
