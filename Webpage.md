@@ -51,6 +51,14 @@ Können mit <ref target="https://www.google.com/" type="href">Ein Link</span> hi
 </figure>
 ```
 
+und ohne Bildunterschrift:
+
+```
+<figure>
+  <graphic url="https://www.filmtourismus.de/wp-content/uploads/2016/06/vor-der-morgenroete-drehorte.jpg"/>
+</figure>
+```
+
 # EN|DE
 
 Wird in allen XML/TEI über ein `<div xml:lang="de">` und ein `<div xml:lang="en">` gesteuert. 
